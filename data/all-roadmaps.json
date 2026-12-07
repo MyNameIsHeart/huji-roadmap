@@ -796,8 +796,8 @@
 "en": "Single-major"
 },
 "department": {
-"he": "הסבת אקדמאים לתואר בוגר אחיות (סיעוד) \"שמיר\" (אסף-הרופא)",
-"en": "Academic converting to BSN in nursing – shamir (Asaf-Harofe)"
+"he": "הסבת אקדמאים לתואר בוגר אחיות )סיעוד( \"שמיר\" )אסף-הרופא(",
+"en": "Academic converting to BSN in nursing - shamir ("
 },
 "departmentId": 247
 },
@@ -4604,7 +4604,7 @@
 "en": "Single-major"
 },
 "department": {
-"he": "אחיות (סיעוד) - \"אסף הרופא\"",
+"he": "אחיות )סיעוד( - \"אסף הרופא\"",
 "en": "Nursing - Asaf Harofeh"
 },
 "departmentId": 234
